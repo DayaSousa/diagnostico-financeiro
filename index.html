@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diagnóstico Financeiro | Dayanne Sousa</title>
+    <meta name="description" content="Diagnóstico Financeiro Personalizado - Entenda sua relação com o dinheiro em 5 minutos">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- PÁGINA 1: LANDING -->
+    <section id="page-landing" class="page active">
+        <!-- HERO SECTION -->
+        <header class="hero-header">
+            <div class="hero-content">
+                <h1 class="title-animated">Diagnóstico Financeiro Personalizado</h1>
+                <p class="hero-subtitle">Entenda sua relação com o dinheiro em 5 minutos</p>
+                <button class="cta-button primary" onclick="scrollToCTA()">Começar Agora</button>
+            </div>
+        </header>
+
+        <!-- WRAPPER: Duas seções lado a lado -->
+        <div class="storytelling-wrapper">
+            <!-- SEÇÃO: O PROBLEMA -->
+            <section class="storytelling-section">
+                <div class="story-content">
+                    <h2>Você sente falta de clareza?</h2>
+                    <p>Muitas mulheres ainda crescem ouvindo que "finanças não é para você". Que é melhor delegar ou depender. Mas a verdade é simples: <strong>sua insegurança não tem a ver com sua capacidade</strong> — é resultado de um condicionamento que precisa ser quebrado.</p>
+                    <p>Gastos desorganizados, falta de direção, dúvidas constantes sobre investimentos... tudo isso é reflexo de uma relação conturbada com o dinheiro.</p>
+                </div>
+            </section>
+
+            <!-- SEÇÃO: A SOLUÇÃO -->
+            <section class="storytelling-section alternate">
+                <div class="story-content">
+                    <h2>Onde começa a mudança...</h2>
+                    <p>Você não precisa de planilhas complicadas ou fórmulas genéricas. O que você precisa é <strong>entender como você realmente se relaciona com o dinheiro</strong>.</p>
+                    <p>Este diagnóstico foi desenvolvido para identificar:</p>
+                    <ul class="story-list">
+                        <li>Como você controla (ou não) seus gastos</li>
+                        <li>Sua capacidade atual de poupar</li>
+                        <li>Seu conhecimento financeiro real</li>
+                        <li>Seu perfil de investidor</li>
+                        <li>Clareza sobre seus objetivos</li>
+                    </ul>
+                </div>
+            </section>
+        </div>
+
+        <!-- SEÇÃO: O DIFERENCIAL -->
+        <section class="methodology-section">
+            <h2>Por que esse diagnóstico é diferente?</h2>
+            <div class="methodology-cards">
+                <div class="method-card">
+                    <h3>Focado em Comportamento</h3>
+                    <p>Não é sobre números. É sobre entender seus hábitos e padrões financeiros.</p>
+                </div>
+                <div class="method-card">
+                    <h3>Rápido e Objetivo</h3>
+                    <p>5 perguntas estratégicas que revelam sua situação real em minutos.</p>
+                </div>
+                <div class="method-card">
+                    <h3>Resultado Acionável</h3>
+                    <p>Você recebe um diagnóstico claro e orientações concretas de próximos passos.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: O RESULTADO -->
+        <section class="results-section">
+            <h2>O que você vai entender</h2>
+            <div class="results-list">
+                <div class="result-item">
+                    <div>
+                        <h4>Seu Nível Atual</h4>
+                        <p>De iniciante a avançada — sem julgamento</p>
+                    </div>
+                </div>
+                <div class="result-item">
+                    <div>
+                        <h4>Seus Pontos Fortes</h4>
+                        <p>Onde você já está fazendo certo</p>
+                    </div>
+                </div>
+                <div class="result-item">
+                    <div>
+                        <h4>Pontos de Atenção</h4>
+                        <p>Onde há espaço para crescimento</p>
+                    </div>
+                </div>
+                <div class="result-item">
+                    <div>
+                        <h4>Próximos Passos</h4>
+                        <p>Recomendações personalizadas para você</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- SEÇÃO: CTA FINAL -->
+        <section class="final-cta-section" id="cta-final">
+            <h2>Pronta para descobrir seu diagnóstico?</h2>
+            <p>O primeiro passo é a clareza. Vamos começar?</p>
+            <button class="cta-button primary large" onclick="goToPage('page-contact')">Começar Meu Diagnóstico</button>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <p><strong>Dayanne Sousa</strong> | Consultoria financeira e de investimentos</p>
+            <p class="footer-secondary">Parceira da Gus Consultoria Financeira</p>
+        </footer>
+    </section>
+
+    <!-- PÁGINA 2: FORMULÁRIO DE DADOS -->
+    <section id="page-contact" class="page">
+        <header class="form-header">
+            <h1>Seus Dados</h1>
+            <button class="back-button" onclick="goToPage('page-landing')">← Voltar</button>
+        </header>
+
+        <main class="form-main compact">
+            <section class="contact-section compact">
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="full-name">Nome Completo *</label>
+                        <input type="text" id="full-name" name="full-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Telefone *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="lgpd-consent" name="lgpd-consent">
+                            <span>Li e aceito os <a href="https://www.gusconsultoria.com/privacidade" target="_blank" class="lgpd-link">termos e a política de privacidade (LGPD)</a>.</span>
+                        </label>
+                    </div>
+                    <button type="submit" class="cta-button full-width">Continuar</button>
+                </form>
+            </section>
+        </main>
+    </section>
+
+    <!-- PÁGINA 3: PERGUNTAS -->
+    <section id="page-questions" class="page">
+        <header class="form-header">
+            <h1>Diagnóstico Financeiro</h1>
+            <button class="back-button" onclick="goToPage('page-contact')">← Voltar</button>
+        </header>
+
+        <main class="form-main compact">
+            <section class="questions-section compact">
+                <form id="questions-form">
+                    <div class="question">
+                        <label>Como você controla seus gastos atualmente?</label>
+                        <div>
+                            <label><input type="radio" name="gastos" value="0"> Não controlo meus gastos</label>
+                            <label><input type="radio" name="gastos" value="1"> Caderno de anotações</label>
+                            <label><input type="radio" name="gastos" value="2"> Aplicativo ou planilha às vezes</label>
+                            <label><input type="radio" name="gastos" value="4"> Controle mensal</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <label>Você consegue poupar parte da sua renda mensal?</label>
+                        <div>
+                            <label><input type="radio" name="poupanca" value="0"> Não consigo poupar</label>
+                            <label><input type="radio" name="poupanca" value="1"> Poupo raramente</label>
+                            <label><input type="radio" name="poupanca" value="2"> Com alguma regularidade</label>
+                            <label><input type="radio" name="poupanca" value="4"> Todo mês de forma planejada</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <label>Como você avalia seu conhecimento sobre finanças?</label>
+                        <div>
+                            <label><input type="radio" name="conhecimento" value="0"> Muito baixo</label>
+                            <label><input type="radio" name="conhecimento" value="1"> Básico</label>
+                            <label><input type="radio" name="conhecimento" value="2"> Intermediário</label>
+                            <label><input type="radio" name="conhecimento" value="4"> Bom / avançado</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <label>Qual melhor representa sua situação atual?</label>
+                        <div>
+                            <label><input type="radio" name="investimento" value="0"> Não invisto</label>
+                            <label><input type="radio" name="investimento" value="1"> Apenas poupança</label>
+                            <label><input type="radio" name="investimento" value="2"> Renda fixa (CDB, Tesouro)</label>
+                            <label><input type="radio" name="investimento" value="4"> Carteira diversificada</label>
+                        </div>
+                    </div>
+                    <div class="question">
+                        <label>Você possui objetivos financeiros claros?</label>
+                        <div>
+                            <label><input type="radio" name="objetivos" value="0"> Não tenho</label>
+                            <label><input type="radio" name="objetivos" value="1"> Ideias vagas</label>
+                            <label><input type="radio" name="objetivos" value="2"> Tenho, mas sem plano</label>
+                            <label><input type="radio" name="objetivos" value="4"> Claros com estratégia</label>
+                        </div>
+                    </div>
+                    <button type="submit" class="cta-button full-width">Enviar Respostas</button>
+                </form>
+            </section>
+        </main>
+    </section>
+
+    <!-- PÁGINA 4: RESULTADO -->
+    <section id="page-result" class="page">
+        <header class="form-header">
+            <h1>Seu Resultado</h1>
+            <button class="back-button" onclick="goToPage('page-landing')">← Início</button>
+        </header>
+
+        <main class="result-main compact">
+            <section id="diagnostic-result" class="result-section compact">
+                <!-- Resultado será inserido aqui via JavaScript -->
+            </section>
+
+            <div class="result-actions">
+                <button class="cta-button primary see-detailed-btn" onclick="goToPage('page-detailed')">Ver Diagnóstico Detalhado</button>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p><strong>Dayanne Sousa</strong> | Consultoria financeira e de investimentos</p>
+            <p class="footer-secondary">Parceira da Gus Consultoria Financeira</p>
+        </footer>
+    </section>
+
+    <!-- PÁGINA 5: DIAGNÓSTICO DETALHADO -->
+    <section id="page-detailed" class="page">
+        <header class="form-header">
+            <h1>Seu Diagnóstico Detalhado</h1>
+            <button class="back-button" onclick="goToPage('page-result')">← Voltar</button>
+        </header>
+
+        <main class="result-main">
+            <section class="detailed-section">
+                <div id="detailed-diagnosis">
+                    <!-- Diagnóstico detalhado será inserido aqui via JavaScript -->
+                </div>
+
+                <!-- Removido botão WhatsApp duplicado e bloco de texto do rodapé -->
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p><strong>Dayanne Sousa</strong> | Consultoria financeira e de investimentos</p>
+            <p class="footer-secondary">Parceira da Gus Consultoria Financeira</p>
+        </footer>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
